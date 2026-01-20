@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Walking (3.5 mph)",
+    "met": 3.8,
+    "category": "cardio",
+    "difficulty": "beginner",
+    "description": "Brisk walking on level surface"
+  },
+  {
+    "id": 2,
+    "name": "Jogging (5 mph)",
+    "met": 8.0,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "Moderate pace jogging"
+  },
+  {
+    "id": 3,
+    "name": "Running (6 mph)",
+    "met": 9.8,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "Steady running pace"
+  },
+  {
+    "id": 4,
+    "name": "Running (8 mph)",
+    "met": 11.5,
+    "category": "cardio",
+    "difficulty": "advanced",
+    "description": "Fast running pace"
+  },
+  {
+    "id": 5,
+    "name": "Cycling (moderate)",
+    "met": 6.8,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "12-14 mph on level terrain"
+  },
+  {
+    "id": 6,
+    "name": "Cycling (vigorous)",
+    "met": 10.0,
+    "category": "cardio",
+    "difficulty": "advanced",
+    "description": "16-19 mph on level terrain"
+  },
+  {
+    "id": 7,
+    "name": "Swimming (moderate)",
+    "met": 6.0,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "General swimming, moderate effort"
+  },
+  {
+    "id": 8,
+    "name": "Swimming (vigorous)",
+    "met": 10.0,
+    "category": "cardio",
+    "difficulty": "advanced",
+    "description": "Fast swimming, vigorous effort"
+  },
+  {
+    "id": 9,
+    "name": "Elliptical Trainer",
+    "met": 5.0,
+    "category": "cardio",
+    "difficulty": "beginner",
+    "description": "Moderate effort on elliptical"
+  },
+  {
+    "id": 10,
+    "name": "Rowing Machine",
+    "met": 7.0,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "Moderate effort rowing"
+  },
+  {
+    "id": 11,
+    "name": "Stair Climbing",
+    "met": 8.0,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "Climbing stairs, moderate pace"
+  },
+  {
+    "id": 12,
+    "name": "HIIT Training",
+    "met": 8.5,
+    "category": "cardio",
+    "difficulty": "advanced",
+    "description": "High-intensity interval training"
+  },
+  {
+    "id": 13,
+    "name": "Dancing",
+    "met": 4.8,
+    "category": "cardio",
+    "difficulty": "beginner",
+    "description": "General dancing, moderate effort"
+  },
+  {
+    "id": 14,
+    "name": "Jump Rope",
+    "met": 12.0,
+    "category": "cardio",
+    "difficulty": "advanced",
+    "description": "Moderate pace jumping rope"
+  },
+  {
+    "id": 15,
+    "name": "Hiking",
+    "met": 6.0,
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "description": "Hiking on moderate terrain"
+  }
+]
